@@ -25,7 +25,7 @@ int main()
     cout << "You have received 2000 coins.\n";
     cout << "You have received very KAK items.\n";
   }else if(rank=='D') {
-    cout << "You have received very KAK iems.\n";
+    cout << "You have received very KAK items.\n";
   }
   return 0;
 }
